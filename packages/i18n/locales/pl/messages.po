@@ -557,6 +557,10 @@ msgstr "Opcje {name}"
 msgid "{name} stopped"
 msgstr "{name}: zatrzymano"
 
+#: packages/i18n/src/image-skip.ts
+msgid "{name} will be skipped in future turns"
+msgstr ""
+
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "{name}, {price} / month"
 msgstr "{name}, {price} / miesiąc"
@@ -1793,8 +1797,7 @@ msgstr "Wszystko, co używa tego klucza, przestanie działać."
 msgid "API key"
 msgstr "Klucz API"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "API key for {provider}"
 msgstr "Klucz API dostawcy {provider}"
 
@@ -2638,9 +2641,13 @@ msgstr "Anulowano"
 msgid "cancelled"
 msgstr "anulowano"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Cancelled"
+msgstr ""
+
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/web/src/components/messages/AskCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Cancelled"
 msgstr "Anulowano"
 
@@ -2926,6 +2933,10 @@ msgstr "Wybierz folder"
 #: apps/web/src/components/billing/SubscriptionGate.tsx
 msgid "Choose how to use Rakazo"
 msgstr "Wybierz sposób korzystania z Rakazo"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Choose where you installed Rakazo."
+msgstr ""
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -3409,8 +3420,7 @@ msgstr "Połącz aplikacje"
 msgid "Connect it again"
 msgstr "Połącz ponownie"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Connect it to {app}"
 msgstr "Połącz z {app}"
 
@@ -4851,6 +4861,10 @@ msgstr "Nie udało się zalogować"
 msgid "Could not sign out"
 msgstr "Nie udało się wylogować"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Could not skip image"
+msgstr ""
+
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Could not speak"
 msgstr "Nie udało się odczytać na głos"
@@ -5197,8 +5211,7 @@ msgstr "Dostawcy danych uwierzytelniających"
 msgid "Credentials are encrypted and never sent to the model."
 msgstr "Dane uwierzytelniające są szyfrowane i nigdy nie trafiają do modelu."
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Credentials: {names}"
 msgstr "Dane uwierzytelniające: {names}"
 
@@ -5865,6 +5878,11 @@ msgstr "Dokument się zmienił. Otwórz go ponownie, aby edytować najnowszą we
 msgid "Don’t have an account?"
 msgstr "Nie masz konta?"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Done"
+msgstr ""
+
 #: apps/mobile/app/(settings)/vault.tsx
 #: apps/mobile/app/bot-settings.tsx
 #: apps/mobile/components/cards/ComputerCard.tsx
@@ -5885,7 +5903,6 @@ msgstr "Nie masz konta?"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 #: apps/web/src/pages/shell/bots/import-setup-card.tsx
 #: apps/web/src/pages/space/ticket-status.ts
-#: packages/i18n/src/activity.ts
 msgid "Done"
 msgstr "Gotowe"
 
@@ -6140,8 +6157,7 @@ msgstr "Identyfikator środowiska"
 msgid "Environment variables"
 msgstr "Zmienne środowiskowe"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Environment variables: {names}"
 msgstr "Zmienne środowiskowe: {names}"
 
@@ -6343,9 +6359,13 @@ msgstr "Bardzo duży (zużywa {rate}× więcej godzin)"
 msgid "failed"
 msgstr "błąd"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Failed"
+msgstr ""
+
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Failed"
 msgstr "Błąd"
 
@@ -6632,6 +6652,10 @@ msgstr "Przygotowywanie"
 msgid "Git event"
 msgstr "Zdarzenie Git"
 
+#: apps/mobile/lib/api/client-update.ts
+msgid "GitHub APK"
+msgstr ""
+
 #: apps/mobile/app/invite.tsx
 #: apps/web/src/components/spaces/InviteDialog.tsx
 msgid "Give a friend {weeks} weeks free"
@@ -6644,6 +6668,10 @@ msgstr "Przejdź do strony głównej"
 #: apps/web/src/pages/shell/keyboard-shortcuts-dialog.tsx
 msgid "Go to bot"
 msgstr "Przejdź do bota"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Google Play"
+msgstr ""
 
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Grant"
@@ -8410,8 +8438,7 @@ msgstr "Nazwy i terminy (opcjonalnie)"
 msgid "Needs an answer"
 msgstr "Wymaga odpowiedzi"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs an email address"
 msgstr "Wymaga adresu e-mail"
 
@@ -8433,9 +8460,10 @@ msgstr "Wymaga identyfikatora klienta OAuth"
 msgid "Needs attention"
 msgstr "Wymaga uwagi"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs input"
-msgstr "Wymaga danych"
+msgstr ""
 
 #: apps/mobile/components/bots/login-bot-group.tsx
 #: apps/web/src/components/credential-providers/LoginBotSettings.tsx
@@ -8454,9 +8482,10 @@ msgstr "Wymaga zalogowania"
 msgid "Needs sign-in"
 msgstr "Wymaga zalogowania"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs takeover"
-msgstr "Wymaga przejęcia sterowania"
+msgstr ""
 
 #: apps/mobile/components/cards/ComputerCard.tsx
 #: apps/web/src/components/computers/ComputerCard.tsx
@@ -8464,8 +8493,7 @@ msgstr "Wymaga przejęcia sterowania"
 msgid "Needs you"
 msgstr "Potrzebuje Cię"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs: {names}"
 msgstr "Wymaga: {names}"
 
@@ -9673,10 +9701,9 @@ msgstr "Wstrzymaj"
 msgid "Pause {name}"
 msgstr "Wstrzymaj {name}"
 
-#: apps/mobile/lib/cards/import-setup.ts
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 #: packages/i18n/src/routine-approval.ts
 msgid "Paused"
 msgstr "Wstrzymano"
@@ -9848,8 +9875,7 @@ msgstr "Zgłoszenia wtyczek"
 msgid "Plugins"
 msgstr "Wtyczki"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Point its source at the new webhook"
 msgstr "Wskaż nowy webhook jako jego źródło"
 
@@ -9983,8 +10009,7 @@ msgstr "Produkty"
 msgid "Profile"
 msgstr "Profil"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Program: {name}"
 msgstr "Program: {name}"
 
@@ -10061,9 +10086,10 @@ msgstr "Zleć pracę swoim botom"
 msgid "Questions, approvals, takeover"
 msgstr "Pytania, zatwierdzenia, przejęcie kontroli"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Queued"
-msgstr "W kolejce"
+msgstr ""
 
 #: apps/mobile/components/thread/message-row.tsx
 #: apps/mobile/components/thread/quote-sheet.tsx
@@ -11082,11 +11108,15 @@ msgstr "Czas uruchomienia musi być w przyszłości."
 msgid "running"
 msgstr "działa"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Running"
+msgstr ""
+
 #: apps/mobile/app/bot-profile.tsx
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: packages/i18n/src/activity.ts
 msgid "Running"
 msgstr "Działa"
 
@@ -12088,6 +12118,10 @@ msgstr "Umiejętności"
 msgid "Skip"
 msgstr "Pomiń"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Skip {name} for the model"
+msgstr ""
+
 #: apps/web/src/lib/models/localized-provider-hint.ts
 msgid "Skip or deploy key"
 msgstr "Pomiń lub użyj klucza wdrożenia"
@@ -12380,9 +12414,10 @@ msgstr "Uruchomiono {count} godz. później"
 msgid "Started {count}m late"
 msgstr "Uruchomiono {count} min później"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Starting"
-msgstr "Uruchamianie"
+msgstr ""
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
@@ -13499,11 +13534,11 @@ msgstr "Zaufane witryny"
 #: apps/mobile/app/peer-chat.tsx
 #: apps/mobile/app/routines.tsx
 #: apps/mobile/app/search.tsx
+#: apps/mobile/components/cards/run-error-actions.tsx
 #: apps/mobile/components/inbox/inbox-error-state.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 #: apps/mobile/components/routines/routine-run-history.tsx
 #: apps/mobile/components/thread/failed-send-bubble.tsx
-#: apps/mobile/components/thread/thread-error-notice.tsx
 #: apps/mobile/components/ui/app-error-boundary.tsx
 #: apps/mobile/lib/pages/page-load-failure.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -13547,6 +13582,7 @@ msgstr "Spróbuj ponownie"
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-header.tsx
 #: apps/mobile/components/thread/thread-pins.ts
+#: apps/mobile/components/thread/thread-screen.tsx
 #: apps/mobile/lib/bots/bot-lifecycle.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/inbox/use-inbox-chat-actions.ts
@@ -13971,13 +14007,11 @@ msgstr "Nazwa użytkownika"
 msgid "Username field label"
 msgstr "Etykieta pola nazwy użytkownika"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses files that are not imported"
 msgstr "Używa plików, które nie są importowane"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses paths on your computer"
 msgstr "Używa ścieżek na Twoim komputerze"
 

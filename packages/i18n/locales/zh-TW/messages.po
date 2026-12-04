@@ -558,6 +558,10 @@ msgstr "{name} 選項"
 msgid "{name} stopped"
 msgstr "{name} 已停止"
 
+#: packages/i18n/src/image-skip.ts
+msgid "{name} will be skipped in future turns"
+msgstr ""
+
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "{name}, {price} / month"
 msgstr "{name}，每月 {price}"
@@ -1794,8 +1798,7 @@ msgstr "所有使用此金鑰的項目都將停止運作。"
 msgid "API key"
 msgstr "API 金鑰"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "API key for {provider}"
 msgstr "{provider} 的 API 金鑰"
 
@@ -2639,9 +2642,13 @@ msgstr "已取消"
 msgid "cancelled"
 msgstr "已取消"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Cancelled"
+msgstr ""
+
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/web/src/components/messages/AskCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Cancelled"
 msgstr "已取消"
 
@@ -2927,6 +2934,10 @@ msgstr "選擇資料夾"
 #: apps/web/src/components/billing/SubscriptionGate.tsx
 msgid "Choose how to use Rakazo"
 msgstr "選擇 Rakazo 的使用方式"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Choose where you installed Rakazo."
+msgstr ""
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -3410,8 +3421,7 @@ msgstr "連接應用程式"
 msgid "Connect it again"
 msgstr "重新連結"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Connect it to {app}"
 msgstr "將其連接到 {app}"
 
@@ -4852,6 +4862,10 @@ msgstr "無法登入"
 msgid "Could not sign out"
 msgstr "無法登出"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Could not skip image"
+msgstr ""
+
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Could not speak"
 msgstr "無法朗讀"
@@ -5198,8 +5212,7 @@ msgstr "憑證供應商"
 msgid "Credentials are encrypted and never sent to the model."
 msgstr "憑證已加密，不會傳送給模型。"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Credentials: {names}"
 msgstr "憑證：{names}"
 
@@ -5866,6 +5879,11 @@ msgstr "文件已變更，請重新開啟以編輯最新版本。"
 msgid "Don’t have an account?"
 msgstr "還沒有帳號？"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Done"
+msgstr ""
+
 #: apps/mobile/app/(settings)/vault.tsx
 #: apps/mobile/app/bot-settings.tsx
 #: apps/mobile/components/cards/ComputerCard.tsx
@@ -5886,7 +5904,6 @@ msgstr "還沒有帳號？"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 #: apps/web/src/pages/shell/bots/import-setup-card.tsx
 #: apps/web/src/pages/space/ticket-status.ts
-#: packages/i18n/src/activity.ts
 msgid "Done"
 msgstr "完成"
 
@@ -6141,8 +6158,7 @@ msgstr "環境 ID"
 msgid "Environment variables"
 msgstr "環境變數"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Environment variables: {names}"
 msgstr "環境變數：{names}"
 
@@ -6344,9 +6360,13 @@ msgstr "特大（消耗 {rate} 倍時數）"
 msgid "failed"
 msgstr "失敗"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Failed"
+msgstr ""
+
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Failed"
 msgstr "失敗"
 
@@ -6633,6 +6653,10 @@ msgstr "正在準備"
 msgid "Git event"
 msgstr "Git 事件"
 
+#: apps/mobile/lib/api/client-update.ts
+msgid "GitHub APK"
+msgstr ""
+
 #: apps/mobile/app/invite.tsx
 #: apps/web/src/components/spaces/InviteDialog.tsx
 msgid "Give a friend {weeks} weeks free"
@@ -6645,6 +6669,10 @@ msgstr "返回首頁"
 #: apps/web/src/pages/shell/keyboard-shortcuts-dialog.tsx
 msgid "Go to bot"
 msgstr "前往機器人"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Google Play"
+msgstr ""
 
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Grant"
@@ -8411,8 +8439,7 @@ msgstr "名稱和術語（選填）"
 msgid "Needs an answer"
 msgstr "需要回覆"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs an email address"
 msgstr "需要電子郵件地址"
 
@@ -8434,9 +8461,10 @@ msgstr "需要 OAuth 用戶端 ID"
 msgid "Needs attention"
 msgstr "需要處理"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs input"
-msgstr "需要輸入"
+msgstr ""
 
 #: apps/mobile/components/bots/login-bot-group.tsx
 #: apps/web/src/components/credential-providers/LoginBotSettings.tsx
@@ -8455,9 +8483,10 @@ msgstr "需要登入"
 msgid "Needs sign-in"
 msgstr "需要登入"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs takeover"
-msgstr "需要接管"
+msgstr ""
 
 #: apps/mobile/components/cards/ComputerCard.tsx
 #: apps/web/src/components/computers/ComputerCard.tsx
@@ -8465,8 +8494,7 @@ msgstr "需要接管"
 msgid "Needs you"
 msgstr "需要你處理"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs: {names}"
 msgstr "需要：{names}"
 
@@ -9674,10 +9702,9 @@ msgstr "暫停"
 msgid "Pause {name}"
 msgstr "暫停 {name}"
 
-#: apps/mobile/lib/cards/import-setup.ts
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 #: packages/i18n/src/routine-approval.ts
 msgid "Paused"
 msgstr "已暫停"
@@ -9849,8 +9876,7 @@ msgstr "外掛提交"
 msgid "Plugins"
 msgstr "外掛"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Point its source at the new webhook"
 msgstr "將其來源指向新的 Webhook"
 
@@ -9984,8 +10010,7 @@ msgstr "商品"
 msgid "Profile"
 msgstr "資料"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Program: {name}"
 msgstr "程式：{name}"
 
@@ -10062,9 +10087,10 @@ msgstr "讓你的機器人開始工作"
 msgid "Questions, approvals, takeover"
 msgstr "提問、核准和接管"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Queued"
-msgstr "排隊中"
+msgstr ""
 
 #: apps/mobile/components/thread/message-row.tsx
 #: apps/mobile/components/thread/quote-sheet.tsx
@@ -11083,11 +11109,15 @@ msgstr "執行時間必須是將來的時間。"
 msgid "running"
 msgstr "執行中"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Running"
+msgstr ""
+
 #: apps/mobile/app/bot-profile.tsx
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: packages/i18n/src/activity.ts
 msgid "Running"
 msgstr "執行中"
 
@@ -12089,6 +12119,10 @@ msgstr "技能"
 msgid "Skip"
 msgstr "跳過"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Skip {name} for the model"
+msgstr ""
+
 #: apps/web/src/lib/models/localized-provider-hint.ts
 msgid "Skip or deploy key"
 msgstr "跳過或使用部署金鑰"
@@ -12381,9 +12415,10 @@ msgstr "延遲 {count} 小時開始"
 msgid "Started {count}m late"
 msgstr "延遲 {count} 分鐘開始"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Starting"
-msgstr "正在開始"
+msgstr ""
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
@@ -13500,11 +13535,11 @@ msgstr "受信任的網站"
 #: apps/mobile/app/peer-chat.tsx
 #: apps/mobile/app/routines.tsx
 #: apps/mobile/app/search.tsx
+#: apps/mobile/components/cards/run-error-actions.tsx
 #: apps/mobile/components/inbox/inbox-error-state.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 #: apps/mobile/components/routines/routine-run-history.tsx
 #: apps/mobile/components/thread/failed-send-bubble.tsx
-#: apps/mobile/components/thread/thread-error-notice.tsx
 #: apps/mobile/components/ui/app-error-boundary.tsx
 #: apps/mobile/lib/pages/page-load-failure.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -13548,6 +13583,7 @@ msgstr "重試"
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-header.tsx
 #: apps/mobile/components/thread/thread-pins.ts
+#: apps/mobile/components/thread/thread-screen.tsx
 #: apps/mobile/lib/bots/bot-lifecycle.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/inbox/use-inbox-chat-actions.ts
@@ -13972,13 +14008,11 @@ msgstr "使用者名稱"
 msgid "Username field label"
 msgstr "使用者名稱欄位標籤"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses files that are not imported"
 msgstr "使用未匯入的檔案"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses paths on your computer"
 msgstr "使用你電腦上的路徑"
 

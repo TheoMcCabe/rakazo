@@ -557,6 +557,10 @@ msgstr "{name} विकल्प"
 msgid "{name} stopped"
 msgstr "{name} रोक दिया गया"
 
+#: packages/i18n/src/image-skip.ts
+msgid "{name} will be skipped in future turns"
+msgstr ""
+
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "{name}, {price} / month"
 msgstr "{name}, {price} / माह"
@@ -1793,8 +1797,7 @@ msgstr "इस कुंजी का उपयोग करने वाली 
 msgid "API key"
 msgstr "API कुंजी"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "API key for {provider}"
 msgstr "{provider} के लिए API कुंजी"
 
@@ -2638,9 +2641,13 @@ msgstr "रद्द किया गया"
 msgid "cancelled"
 msgstr "रद्द"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Cancelled"
+msgstr ""
+
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/web/src/components/messages/AskCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Cancelled"
 msgstr "रद्द किया गया"
 
@@ -2926,6 +2933,10 @@ msgstr "फ़ोल्डर चुनें"
 #: apps/web/src/components/billing/SubscriptionGate.tsx
 msgid "Choose how to use Rakazo"
 msgstr "चुनें कि Rakazo का उपयोग कैसे करें"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Choose where you installed Rakazo."
+msgstr ""
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -3409,8 +3420,7 @@ msgstr "ऐप कनेक्ट करें"
 msgid "Connect it again"
 msgstr "इसे फिर से कनेक्ट करें"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Connect it to {app}"
 msgstr "इसे {app} से कनेक्ट करें"
 
@@ -4851,6 +4861,10 @@ msgstr "साइन इन नहीं हो सका"
 msgid "Could not sign out"
 msgstr "साइन आउट नहीं हो सका"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Could not skip image"
+msgstr ""
+
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Could not speak"
 msgstr "बोला नहीं जा सका"
@@ -5197,8 +5211,7 @@ msgstr "क्रेडेंशियल प्रोवाइडर"
 msgid "Credentials are encrypted and never sent to the model."
 msgstr "क्रेडेंशियल एन्क्रिप्टेड होते हैं और मॉडल को कभी नहीं भेजे जाते।"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Credentials: {names}"
 msgstr "क्रेडेंशियल: {names}"
 
@@ -5865,6 +5878,11 @@ msgstr "दस्तावेज़ बदल गया है। नवीन�
 msgid "Don’t have an account?"
 msgstr "खाता नहीं है?"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Done"
+msgstr ""
+
 #: apps/mobile/app/(settings)/vault.tsx
 #: apps/mobile/app/bot-settings.tsx
 #: apps/mobile/components/cards/ComputerCard.tsx
@@ -5885,7 +5903,6 @@ msgstr "खाता नहीं है?"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 #: apps/web/src/pages/shell/bots/import-setup-card.tsx
 #: apps/web/src/pages/space/ticket-status.ts
-#: packages/i18n/src/activity.ts
 msgid "Done"
 msgstr "पूर्ण"
 
@@ -6140,8 +6157,7 @@ msgstr "एनवायरनमेंट ID"
 msgid "Environment variables"
 msgstr "एनवायरनमेंट वेरिएबल"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Environment variables: {names}"
 msgstr "एनवायरनमेंट वेरिएबल: {names}"
 
@@ -6343,9 +6359,13 @@ msgstr "एक्स्ट्रा लार्ज ({rate}× घंटे इ�
 msgid "failed"
 msgstr "असफल"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Failed"
+msgstr ""
+
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Failed"
 msgstr "विफल"
 
@@ -6632,6 +6652,10 @@ msgstr "तैयार हो रहा है"
 msgid "Git event"
 msgstr "Git इवेंट"
 
+#: apps/mobile/lib/api/client-update.ts
+msgid "GitHub APK"
+msgstr ""
+
 #: apps/mobile/app/invite.tsx
 #: apps/web/src/components/spaces/InviteDialog.tsx
 msgid "Give a friend {weeks} weeks free"
@@ -6644,6 +6668,10 @@ msgstr "होम पर जाएँ"
 #: apps/web/src/pages/shell/keyboard-shortcuts-dialog.tsx
 msgid "Go to bot"
 msgstr "बॉट पर जाएं"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Google Play"
+msgstr ""
 
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Grant"
@@ -8410,8 +8438,7 @@ msgstr "नाम और शब्द (वैकल्पिक)"
 msgid "Needs an answer"
 msgstr "जवाब चाहिए"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs an email address"
 msgstr "ईमेल पता चाहिए"
 
@@ -8433,9 +8460,10 @@ msgstr "OAuth क्लाइंट ID चाहिए"
 msgid "Needs attention"
 msgstr "ध्यान देने की ज़रूरत"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs input"
-msgstr "इनपुट चाहिए"
+msgstr ""
 
 #: apps/mobile/components/bots/login-bot-group.tsx
 #: apps/web/src/components/credential-providers/LoginBotSettings.tsx
@@ -8454,9 +8482,10 @@ msgstr "साइन इन ज़रूरी"
 msgid "Needs sign-in"
 msgstr "साइन-इन ज़रूरी है"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs takeover"
-msgstr "नियंत्रण लेना ज़रूरी"
+msgstr ""
 
 #: apps/mobile/components/cards/ComputerCard.tsx
 #: apps/web/src/components/computers/ComputerCard.tsx
@@ -8464,8 +8493,7 @@ msgstr "नियंत्रण लेना ज़रूरी"
 msgid "Needs you"
 msgstr "आपकी ज़रूरत है"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs: {names}"
 msgstr "ज़रूरी: {names}"
 
@@ -9673,10 +9701,9 @@ msgstr "रोकें"
 msgid "Pause {name}"
 msgstr "{name} रोकें"
 
-#: apps/mobile/lib/cards/import-setup.ts
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 #: packages/i18n/src/routine-approval.ts
 msgid "Paused"
 msgstr "रोका गया"
@@ -9848,8 +9875,7 @@ msgstr "प्लगइन सबमिशन"
 msgid "Plugins"
 msgstr "प्लगइन"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Point its source at the new webhook"
 msgstr "इसके स्रोत को नए वेबहुक पर सेट करें"
 
@@ -9983,8 +10009,7 @@ msgstr "उत्पाद"
 msgid "Profile"
 msgstr "प्रोफ़ाइल"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Program: {name}"
 msgstr "प्रोग्राम: {name}"
 
@@ -10061,9 +10086,10 @@ msgstr "अपने बॉट को काम पर लगाएँ"
 msgid "Questions, approvals, takeover"
 msgstr "प्रश्न, अनुमोदन, नियंत्रण लेना"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Queued"
-msgstr "कतार में"
+msgstr ""
 
 #: apps/mobile/components/thread/message-row.tsx
 #: apps/mobile/components/thread/quote-sheet.tsx
@@ -11082,11 +11108,15 @@ msgstr "चलाने का समय भविष्य में होन�
 msgid "running"
 msgstr "चल रहा है"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Running"
+msgstr ""
+
 #: apps/mobile/app/bot-profile.tsx
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: packages/i18n/src/activity.ts
 msgid "Running"
 msgstr "चल रहा है"
 
@@ -12088,6 +12118,10 @@ msgstr "स्किल्स"
 msgid "Skip"
 msgstr "छोड़ें"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Skip {name} for the model"
+msgstr ""
+
 #: apps/web/src/lib/models/localized-provider-hint.ts
 msgid "Skip or deploy key"
 msgstr "छोड़ें या डिप्लॉय कुंजी दें"
@@ -12380,9 +12414,10 @@ msgstr "{count} घंटे देर से शुरू हुआ"
 msgid "Started {count}m late"
 msgstr "{count} मिनट देर से शुरू हुआ"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Starting"
-msgstr "शुरू हो रहा है"
+msgstr ""
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
@@ -13499,11 +13534,11 @@ msgstr "विश्वसनीय साइटें"
 #: apps/mobile/app/peer-chat.tsx
 #: apps/mobile/app/routines.tsx
 #: apps/mobile/app/search.tsx
+#: apps/mobile/components/cards/run-error-actions.tsx
 #: apps/mobile/components/inbox/inbox-error-state.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 #: apps/mobile/components/routines/routine-run-history.tsx
 #: apps/mobile/components/thread/failed-send-bubble.tsx
-#: apps/mobile/components/thread/thread-error-notice.tsx
 #: apps/mobile/components/ui/app-error-boundary.tsx
 #: apps/mobile/lib/pages/page-load-failure.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -13547,6 +13582,7 @@ msgstr "फिर से कोशिश करें"
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-header.tsx
 #: apps/mobile/components/thread/thread-pins.ts
+#: apps/mobile/components/thread/thread-screen.tsx
 #: apps/mobile/lib/bots/bot-lifecycle.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/inbox/use-inbox-chat-actions.ts
@@ -13971,13 +14007,11 @@ msgstr "यूज़रनेम"
 msgid "Username field label"
 msgstr "यूज़रनेम फ़ील्ड लेबल"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses files that are not imported"
 msgstr "ऐसी फ़ाइलें इस्तेमाल करता है जो इंपोर्ट नहीं होतीं"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses paths on your computer"
 msgstr "आपके कंप्यूटर के पाथ इस्तेमाल करता है"
 

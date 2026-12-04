@@ -557,6 +557,10 @@ msgstr "Tuỳ chọn {name}"
 msgid "{name} stopped"
 msgstr "{name} đã dừng"
 
+#: packages/i18n/src/image-skip.ts
+msgid "{name} will be skipped in future turns"
+msgstr ""
+
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "{name}, {price} / month"
 msgstr "{name}, {price} / tháng"
@@ -1793,8 +1797,7 @@ msgstr "Mọi thứ đang dùng khoá này sẽ ngừng hoạt động."
 msgid "API key"
 msgstr "Khoá API"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "API key for {provider}"
 msgstr "Khoá API cho {provider}"
 
@@ -2638,9 +2641,13 @@ msgstr "Đã huỷ"
 msgid "cancelled"
 msgstr "đã huỷ"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Cancelled"
+msgstr ""
+
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/web/src/components/messages/AskCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Cancelled"
 msgstr "Đã huỷ"
 
@@ -2926,6 +2933,10 @@ msgstr "Chọn thư mục"
 #: apps/web/src/components/billing/SubscriptionGate.tsx
 msgid "Choose how to use Rakazo"
 msgstr "Chọn cách dùng Rakazo"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Choose where you installed Rakazo."
+msgstr ""
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -3409,8 +3420,7 @@ msgstr "Kết nối ứng dụng"
 msgid "Connect it again"
 msgstr "Kết nối lại"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Connect it to {app}"
 msgstr "Kết nối nó với {app}"
 
@@ -4851,6 +4861,10 @@ msgstr "Không đăng nhập được"
 msgid "Could not sign out"
 msgstr "Không đăng xuất được"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Could not skip image"
+msgstr ""
+
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Could not speak"
 msgstr "Không phát giọng được"
@@ -5197,8 +5211,7 @@ msgstr "Nhà cung cấp thông tin đăng nhập"
 msgid "Credentials are encrypted and never sent to the model."
 msgstr "Thông tin đăng nhập được mã hoá và không bao giờ gửi tới mô hình."
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Credentials: {names}"
 msgstr "Thông tin đăng nhập: {names}"
 
@@ -5865,6 +5878,11 @@ msgstr "Tài liệu đã thay đổi. Mở lại để sửa bản mới nhất.
 msgid "Don’t have an account?"
 msgstr "Chưa có tài khoản?"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Done"
+msgstr ""
+
 #: apps/mobile/app/(settings)/vault.tsx
 #: apps/mobile/app/bot-settings.tsx
 #: apps/mobile/components/cards/ComputerCard.tsx
@@ -5885,7 +5903,6 @@ msgstr "Chưa có tài khoản?"
 #: apps/web/src/pages/shell/bots/bot-export-picker.tsx
 #: apps/web/src/pages/shell/bots/import-setup-card.tsx
 #: apps/web/src/pages/space/ticket-status.ts
-#: packages/i18n/src/activity.ts
 msgid "Done"
 msgstr "Xong"
 
@@ -6140,8 +6157,7 @@ msgstr "ID môi trường"
 msgid "Environment variables"
 msgstr "Biến môi trường"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Environment variables: {names}"
 msgstr "Biến môi trường: {names}"
 
@@ -6343,9 +6359,13 @@ msgstr "Rất lớn (tính {rate}× số giờ)"
 msgid "failed"
 msgstr "thất bại"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Failed"
+msgstr ""
+
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
-#: packages/i18n/src/activity.ts
 msgid "Failed"
 msgstr "Thất bại"
 
@@ -6632,6 +6652,10 @@ msgstr "Đang chuẩn bị"
 msgid "Git event"
 msgstr "Sự kiện Git"
 
+#: apps/mobile/lib/api/client-update.ts
+msgid "GitHub APK"
+msgstr ""
+
 #: apps/mobile/app/invite.tsx
 #: apps/web/src/components/spaces/InviteDialog.tsx
 msgid "Give a friend {weeks} weeks free"
@@ -6644,6 +6668,10 @@ msgstr "Về trang chủ"
 #: apps/web/src/pages/shell/keyboard-shortcuts-dialog.tsx
 msgid "Go to bot"
 msgstr "Đến trợ lý"
+
+#: apps/mobile/lib/api/client-update.ts
+msgid "Google Play"
+msgstr ""
 
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Grant"
@@ -8410,8 +8438,7 @@ msgstr "Tên riêng và thuật ngữ (tuỳ chọn)"
 msgid "Needs an answer"
 msgstr "Cần trả lời"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs an email address"
 msgstr "Cần địa chỉ email"
 
@@ -8433,9 +8460,10 @@ msgstr "Cần OAuth client ID"
 msgid "Needs attention"
 msgstr "Cần chú ý"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs input"
-msgstr "Cần nhập thêm"
+msgstr ""
 
 #: apps/mobile/components/bots/login-bot-group.tsx
 #: apps/web/src/components/credential-providers/LoginBotSettings.tsx
@@ -8454,9 +8482,10 @@ msgstr "Cần đăng nhập"
 msgid "Needs sign-in"
 msgstr "Cần đăng nhập"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Needs takeover"
-msgstr "Cần tiếp quản"
+msgstr ""
 
 #: apps/mobile/components/cards/ComputerCard.tsx
 #: apps/web/src/components/computers/ComputerCard.tsx
@@ -8464,8 +8493,7 @@ msgstr "Cần tiếp quản"
 msgid "Needs you"
 msgstr "Cần bạn"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Needs: {names}"
 msgstr "Cần: {names}"
 
@@ -9673,10 +9701,9 @@ msgstr "Tạm dừng"
 msgid "Pause {name}"
 msgstr "Tạm dừng {name}"
 
-#: apps/mobile/lib/cards/import-setup.ts
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 #: packages/i18n/src/routine-approval.ts
 msgid "Paused"
 msgstr "Đã tạm dừng"
@@ -9848,8 +9875,7 @@ msgstr "Tiện ích mở rộng được gửi duyệt"
 msgid "Plugins"
 msgstr "Tiện ích mở rộng"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Point its source at the new webhook"
 msgstr "Trỏ nguồn của nó sang webhook mới"
 
@@ -9983,8 +10009,7 @@ msgstr "Sản phẩm"
 msgid "Profile"
 msgstr "Hồ sơ"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Program: {name}"
 msgstr "Chương trình: {name}"
 
@@ -10061,9 +10086,10 @@ msgstr "Cho trợ lý của bạn bắt tay vào việc"
 msgid "Questions, approvals, takeover"
 msgstr "Câu hỏi, phê duyệt, tiếp quản"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Queued"
-msgstr "Đang xếp hàng"
+msgstr ""
 
 #: apps/mobile/components/thread/message-row.tsx
 #: apps/mobile/components/thread/quote-sheet.tsx
@@ -11082,11 +11108,15 @@ msgstr "Thời điểm chạy phải ở tương lai."
 msgid "running"
 msgstr "đang chạy"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
+msgid "Running"
+msgstr ""
+
 #: apps/mobile/app/bot-profile.tsx
 #: apps/mobile/components/thread/special-message-card.tsx
 #: apps/web/src/components/messages/SubagentCard.tsx
 #: apps/web/src/pages/routines/RoutineList.tsx
-#: packages/i18n/src/activity.ts
 msgid "Running"
 msgstr "Đang chạy"
 
@@ -12088,6 +12118,10 @@ msgstr "Kỹ năng"
 msgid "Skip"
 msgstr "Bỏ qua"
 
+#: packages/i18n/src/image-skip.ts
+msgid "Skip {name} for the model"
+msgstr ""
+
 #: apps/web/src/lib/models/localized-provider-hint.ts
 msgid "Skip or deploy key"
 msgstr "Bỏ qua hoặc deploy key"
@@ -12380,9 +12414,10 @@ msgstr "Bắt đầu trễ {count} giờ"
 msgid "Started {count}m late"
 msgstr "Bắt đầu trễ {count} phút"
 
-#: packages/i18n/src/activity.ts
+#. js-lingui-explicit-id
+#: packages/i18n/src/run-status.ts
 msgid "Starting"
-msgstr "Đang khởi động"
+msgstr ""
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
@@ -13499,11 +13534,11 @@ msgstr "Trang tin cậy"
 #: apps/mobile/app/peer-chat.tsx
 #: apps/mobile/app/routines.tsx
 #: apps/mobile/app/search.tsx
+#: apps/mobile/components/cards/run-error-actions.tsx
 #: apps/mobile/components/inbox/inbox-error-state.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 #: apps/mobile/components/routines/routine-run-history.tsx
 #: apps/mobile/components/thread/failed-send-bubble.tsx
-#: apps/mobile/components/thread/thread-error-notice.tsx
 #: apps/mobile/components/ui/app-error-boundary.tsx
 #: apps/mobile/lib/pages/page-load-failure.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -13547,6 +13582,7 @@ msgstr "Thử lại"
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-header.tsx
 #: apps/mobile/components/thread/thread-pins.ts
+#: apps/mobile/components/thread/thread-screen.tsx
 #: apps/mobile/lib/bots/bot-lifecycle.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/inbox/use-inbox-chat-actions.ts
@@ -13971,13 +14007,11 @@ msgstr "Tên đăng nhập"
 msgid "Username field label"
 msgstr "Nhãn trường tên đăng nhập"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses files that are not imported"
 msgstr "Dùng các tệp chưa được nhập"
 
-#: apps/mobile/lib/cards/import-setup.ts
-#: apps/web/src/pages/shell/bots/import-status.ts
+#: packages/i18n/src/import-need.ts
 msgid "Uses paths on your computer"
 msgstr "Dùng đường dẫn trên máy tính của bạn"
 
